@@ -74,6 +74,7 @@ export const COMERCIALES: Comercial[] = [
   /* ── 1 · Compra Ágil · 15.500 búsquedas/mes ─────────────────── */
   {
     slug: "compra-agil",
+    conCorreo: true,
     titulo: "Compra Ágil de Mercado Público: entérate a tiempo y postula",
     tituloSeo: "Compra Ágil Mercado Público: cómo postular — IAutoLicita",
     descripcion:
