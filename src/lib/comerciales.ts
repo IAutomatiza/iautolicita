@@ -179,7 +179,7 @@ export const COMERCIALES: Comercial[] = [
       {
         dato: "Todo el mercado, filtrado",
         glosa:
-          "Licitaciones, Compra Ágil, convenio marco y grandes compras en un solo lugar.",
+          "Licitaciones y Compra Ágil en un solo lugar.",
       },
       {
         dato: "Las bases, leídas",
