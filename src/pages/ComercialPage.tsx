@@ -8,6 +8,7 @@ import Eyebrow from "../components/ui/Eyebrow";
 import { POR_SLUG_COMERCIAL, rutaComercial } from "../lib/comerciales";
 import { POR_SLUG as TERMINOS, rutaTermino } from "../lib/glosario";
 import { enlaceApp } from "../lib/cta";
+import BuscadorEjemplo from "../components/BuscadorEjemplo";
 import CorreoAlertasEjemplo from "../components/CorreoAlertasEjemplo";
 import SinRiesgo, { SIN_RIESGO_CON_DIAS } from "../components/SinRiesgo";
 
@@ -89,6 +90,7 @@ export default function ComercialPage({ slug }: { slug: string }) {
             </div>
 
             {c.conCorreo && <CorreoAlertasEjemplo />}
+            {c.conBuscador && <BuscadorEjemplo />}
 
             <div className="mt-16 space-y-12">
               {c.bloques.map((b) => (

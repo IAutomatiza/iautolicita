@@ -68,6 +68,8 @@ export type Comercial = {
   glosario: string[];
   /** Muestra bajo las tres pruebas el ejemplo del correo de cada mañana. */
   conCorreo?: boolean;
+  /** 7-dic (W7): ejemplo del buscador por producto bajo las 3 cajitas. */
+  conBuscador?: boolean;
 };
 
 export const COMERCIALES: Comercial[] = [
@@ -328,6 +330,7 @@ export const COMERCIALES: Comercial[] = [
   /* ── 4 · Buscador · 3.000/mes ───────────────────────────────── */
   {
     slug: "buscador-licitaciones",
+    conBuscador: true,
     titulo: "Un buscador que entiende lo que vendes",
     tituloSeo: "Buscador de licitaciones con IA — IAutoLicita",
     descripcion:
