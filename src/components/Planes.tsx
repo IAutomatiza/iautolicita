@@ -58,7 +58,6 @@ export default function Planes() {
           <h1 className="font-display text-[34px] font-semibold leading-[1.05] tracking-[-0.03em] text-cream-50 md:text-[46px]">
             Cuesta menos que perder <span className="text-brand-600 italic">una licitación.</span>
           </h1>
-          <p className="mt-2 font-sans text-[16px] text-cream-300">Sin permanencia · cancelas cuando quieras</p>
         </div>
 
         <div className="mt-7 grid overflow-hidden rounded-2xl border-2 bg-white shadow-[0_30px_60px_-30px_rgba(0,100,224,.35)] md:grid-cols-[1fr_1.1fr]" style={{ borderColor: AZUL }}>
