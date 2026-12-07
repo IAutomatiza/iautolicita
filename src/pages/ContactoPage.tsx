@@ -38,9 +38,6 @@ export default function ContactoPage() {
                 <h1 className="font-display font-medium text-[40px] md:text-[54px] leading-[1.02] tracking-[-0.04em] text-white">
                   Media hora con <span className="serif-em text-[#BFD6FF]">tus</span> licitaciones.
                 </h1>
-                <p className="mt-5 font-sans text-[16.5px] leading-[1.6] text-white/85">
-                  No es una demo con datos de mentira. Es tu empresa, tu rubro y lo que el Estado está comprando hoy.
-                </p>
               </div>
               <div className="flex flex-col justify-center p-8 md:p-12 lg:col-start-2 lg:row-span-2 lg:row-start-1">
                 <h2 className="font-display text-[24px] font-semibold tracking-[-0.02em] text-cream-50">Pide tu reunión</h2>
