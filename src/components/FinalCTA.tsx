@@ -170,11 +170,11 @@ export default function FinalCTA() {
             </div>
 
             {/* Trust line — micro signals, not big stats */}
-            <div className="mt-12 md:mt-14 flex flex-wrap items-center justify-center gap-x-5 gap-y-2.5 font-mono text-[10.5px] uppercase tracking-[0.18em]">
+            <div className="mt-6 flex flex-wrap items-center justify-center gap-x-5 gap-y-2.5 font-mono text-[10.5px] uppercase tracking-[0.18em]">
               {[
-                "14 días gratis, sin tarjeta",
-                "Sin instalar nada",
-                "Desde el navegador",
+                "Sin tarjeta",
+                "Sin permanencia",
+                "Cancelas cuando quieras",
               ].map((t, i, arr) => (
                 <span
                   key={t}

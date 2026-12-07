@@ -9,6 +9,7 @@ import { POR_SLUG, rutaTermino, RUTA_GLOSARIO } from "../lib/glosario";
 import { enlaceApp } from "../lib/cta";
 import AnatomiaId from "../components/AnatomiaId";
 import LineaPasos from "../components/LineaPasos";
+import SinRiesgo, { SIN_RIESGO_CON_DIAS } from "../components/SinRiesgo";
 
 /* La ficha de un término del glosario.
 
@@ -169,9 +170,7 @@ export default function GlosarioTerminoPage() {
               {/* Deliberadamente sin promesa de duración: «no caduca» es
                   un compromiso que ata al negocio, y si mañana el plan
                   gratis cambia quedan todas las fichas mintiendo. */}
-              <p className="mt-3 font-sans text-[13.5px] leading-[1.5] text-cream-400">
-                14 días gratis, sin tarjeta.
-              </p>
+              <SinRiesgo items={SIN_RIESGO_CON_DIAS} className="mt-3" />
             </section>
 
             {/* El tejido interno: cada ficha sostiene a sus vecinas. */}

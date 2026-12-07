@@ -7,6 +7,7 @@ import Seo from "../components/Seo";
 import Eyebrow from "../components/ui/Eyebrow";
 import { POR_SLUG_AYUDA, rutaAyuda, RUTA_AYUDA } from "../lib/ayuda";
 import { enlaceApp } from "../lib/cta";
+import SinRiesgo, { SIN_RIESGO_CON_DIAS } from "../components/SinRiesgo";
 
 /* Una ficha del centro de ayuda.
 
@@ -110,9 +111,7 @@ export default function AyudaFichaPage({ slug }: { slug: string }) {
                   className="transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
                 />
               </a>
-              <p className="mt-3 font-sans text-[13.5px] text-cream-400">
-                14 días gratis, sin tarjeta.
-              </p>
+              <SinRiesgo items={SIN_RIESGO_CON_DIAS} className="mt-3" />
             </section>
 
             {f.vecinos.length > 0 && (

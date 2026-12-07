@@ -9,6 +9,7 @@
 ═══════════════════════════════════════════════════════════════ */
 import { Check, MoveRight } from "lucide-react";
 import { enlaceApp } from "../lib/cta";
+import SinRiesgo from "./SinRiesgo";
 
 const APP = enlaceApp("planes");
 const AZUL = "#0064E0";
@@ -77,7 +78,10 @@ export default function Planes() {
               </p>
               <p className="mt-2 font-sans text-[15px] font-medium text-brand-600">14 días gratis, sin tarjeta</p>
             </div>
-            <Boton txt="Probar 14 días gratis" lleno />
+            <div>
+              <Boton txt="Probar 14 días gratis" lleno />
+              <SinRiesgo items={["Sin permanencia", "cancelas cuando quieras"]} className="mt-2.5 text-center" />
+            </div>
           </div>
           <div className="flex flex-col justify-center gap-5 border-t border-[var(--hairline)] p-7 md:border-l md:border-t-0 md:p-9">
             <p className="font-sans text-[13px] font-semibold uppercase tracking-[0.12em] text-cream-400">Lo que incluye</p>

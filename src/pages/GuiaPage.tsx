@@ -8,6 +8,7 @@ import Eyebrow from "../components/ui/Eyebrow";
 import { POR_SLUG_GUIA, rutaGuia, minutosDe, RUTA_GUIAS } from "../lib/guias";
 import { POR_SLUG as TERMINOS, rutaTermino } from "../lib/glosario";
 import { enlaceApp } from "../lib/cta";
+import SinRiesgo, { SIN_RIESGO_CON_DIAS } from "../components/SinRiesgo";
 
 /* Una guía completa.
 
@@ -150,9 +151,7 @@ export default function GuiaPage({ slug }: { slug: string }) {
                   className="transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
                 />
               </a>
-              <p className="mt-3 font-sans text-[13.5px] text-cream-400">
-                14 días gratis, sin tarjeta.
-              </p>
+              <SinRiesgo items={SIN_RIESGO_CON_DIAS} className="mt-3" />
             </section>
 
             {g.glosario.length > 0 && (

@@ -9,6 +9,7 @@ import { POR_SLUG_COMERCIAL, rutaComercial } from "../lib/comerciales";
 import { POR_SLUG as TERMINOS, rutaTermino } from "../lib/glosario";
 import { enlaceApp } from "../lib/cta";
 import CorreoAlertasEjemplo from "../components/CorreoAlertasEjemplo";
+import SinRiesgo, { SIN_RIESGO_CON_DIAS } from "../components/SinRiesgo";
 
 /* Las páginas que venden.
 
@@ -66,9 +67,7 @@ export default function ComercialPage({ slug }: { slug: string }) {
 
             <div className="mt-9">
               <CTA grande />
-              <p className="mt-3 font-sans text-[13.5px] text-cream-400">
-                14 días gratis, sin tarjeta.
-              </p>
+              <SinRiesgo items={SIN_RIESGO_CON_DIAS} className="mt-3" />
             </div>
 
             {/* Las tres pruebas. Van arriba porque son lo que decide si
@@ -139,9 +138,7 @@ export default function ComercialPage({ slug }: { slug: string }) {
               <div className="mt-7">
                 <CTA grande />
               </div>
-              <p className="mt-3 font-sans text-[13.5px] text-cream-400">
-                14 días gratis, sin tarjeta. Sin reunión previa.
-              </p>
+              <SinRiesgo items={[...SIN_RIESGO_CON_DIAS, "sin reunión previa"]} className="mt-3" />
             </section>
 
             {/* Hacia el glosario: la página comercial vende, y el

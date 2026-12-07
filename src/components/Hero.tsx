@@ -2,6 +2,7 @@ import { ArrowRight } from "lucide-react";
 import CtaButton from "./ui/CtaButton";
 import { useEffect, useState } from "react";
 import useScrollProgress, { lerp } from "../hooks/useScrollProgress";
+import SinRiesgo from "./SinRiesgo";
 
 export default function Hero() {
   // Cinematic Salix-style scroll reveal — desktop only.
@@ -77,6 +78,7 @@ export default function Hero() {
               <ArrowRight className="h-[15px] w-[15px] transition-transform group-hover:translate-x-0.5" strokeWidth={2} />
             </a>
           </div>
+          <SinRiesgo className="mt-4 text-center reveal" />
         </div>
 
         {/* Cinematic scroll-linked dashboard reveal.

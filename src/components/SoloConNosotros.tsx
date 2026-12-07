@@ -11,6 +11,7 @@ import { ContainerScroll, CardSticky } from "./ui/CardsStack";
 import { enlaceApp } from "../lib/cta";
 import Eyebrow from "./ui/Eyebrow";
 import useInView from "../hooks/useInView";
+import SinRiesgo from "./SinRiesgo";
 
 /* ════════════════════════════════════════════════════════════
    "Solo acá lo tienes" — las ventajas que nadie más ofrece en
@@ -124,6 +125,7 @@ export default function SoloConNosotros() {
                   <ChevronRight className="h-4 w-4 text-[#202020]" strokeWidth={2.2} />
                 </span>
               </a>
+              <SinRiesgo className="mt-3" />
             </div>
           </div>
 
