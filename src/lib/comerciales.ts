@@ -344,9 +344,9 @@ export const COMERCIALES: Comercial[] = [
           "Encuentra lo que calza aunque el organismo lo haya titulado de otra forma.",
       },
       {
-        dato: "Los cuatro canales juntos",
+        dato: "Licitaciones y Compra Ágil juntas",
         glosa:
-          "Licitaciones, Compra Ágil, convenio marco y grandes compras.",
+          "Las dos en un solo aviso, ordenadas por cierre.",
       },
       {
         dato: "Con precio de referencia",
@@ -390,7 +390,7 @@ export const COMERCIALES: Comercial[] = [
       },
       {
         q: "¿Busca también en Compra Ágil?",
-        a: "Sí, y en convenio marco y grandes compras. Los cuatro canales en un solo lugar, porque el mercado no está sólo en las licitaciones.",
+        a: "Sí. Licitaciones y Compras Ágiles en un solo lugar, porque el mercado no está sólo en las licitaciones.",
       },
       {
         q: "¿Cuánto cuesta probarlo?",
