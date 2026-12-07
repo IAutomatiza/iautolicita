@@ -26,7 +26,8 @@ export default function NoEncontradaPage() {
           <ul className="mt-8 space-y-3 font-sans text-[15px] text-cream-200">
             <li><Link className="text-amber-400 hover:underline" to="/">Ir al inicio</Link></li>
             <li><Link className="text-amber-400 hover:underline" to="/compra-agil">Compra Ágil</Link></li>
-            <li><Link className="text-amber-400 hover:underline" to="/glosario">Glosario de Mercado Público</Link></li>
+            <li><Link className="text-amber-400 hover:underline" to="/buscador-licitaciones">Buscador de licitaciones</Link></li>
+            <li><Link className="text-amber-400 hover:underline" to="/guias">Guías</Link></li>
             <li><Link className="text-amber-400 hover:underline" to="/precios">Planes y precios</Link></li>
           </ul>
         </div>

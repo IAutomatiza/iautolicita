@@ -160,11 +160,12 @@ export const TERMINOS: Documento = {
   ruta: "/terminos",
   titulo: "Términos y condiciones",
   bajada: "Las reglas del servicio, en castellano y sin letra chica.",
-  actualizado: "25 de noviembre de 2026",
+  actualizado: "7 de diciembre de 2026",
   secciones: [
     {
       titulo: "Qué es el servicio",
       parrafos: [
+        "IAutoLicita es un producto de IAUTOMATIZA SPA, RUT 78.203.877-K, con domicilio en Av. Presidente Kennedy 7440, oficina 701, Vitacura, Santiago de Chile.",
         "IAutoLicita es una plataforma que monitorea las compras públicas de Chile, detecta las licitaciones y compras ágiles que calzan con lo que vende tu empresa, y te ayuda a leer sus bases y a preparar tu oferta.",
         "Es una herramienta de apoyo. Las decisiones comerciales —a qué postular, a qué precio, con qué documentos— las tomas tú.",
       ],
@@ -180,7 +181,7 @@ export const TERMINOS: Documento = {
       titulo: "Planes y pagos",
       parrafos: [
         "Al abrir una cuenta tienes 14 días de prueba gratis del plan Alertas, sin tarjeta. Al terminar la prueba no se cobra nada de forma automática: los avisos se detienen hasta que contrates un plan.",
-        "El plan Alertas cuesta $9.990 al mes, con IVA incluido. Los planes Pro y Max se cobran por adelantado, mensual o anualmente, en pesos chilenos y con IVA sobre el valor neto publicado; en ellos el pago anual equivale a diez meses.",
+        "El plan Alertas cuesta $9.990 al mes, con IVA incluido. Si más adelante ofrecemos otros planes, su precio y forma de pago se informan antes de contratar.",
         "No hay permanencia mínima: puedes cancelar cuando quieras y el servicio sigue disponible hasta el término del período ya pagado. Los períodos ya transcurridos no se devuelven.",
         "Si cambiamos los precios, avisamos con anticipación y el cambio rige desde tu siguiente renovación.",
       ],
