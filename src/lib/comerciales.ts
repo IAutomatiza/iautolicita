@@ -121,7 +121,7 @@ export const COMERCIALES: Comercial[] = [
         titulo: "Qué hace IAutoLicita con eso",
         parrafos: [
           "Nos dices qué vendes y armamos tu búsqueda; si ya le vendiste al Estado, con tu RUT (opcional) la armamos sola desde tu historial. No hay que tipear categorías ni adivinar códigos.",
-          "Desde ahí, las Compras Ágiles que calzan contigo te llegan filtradas — junto con las licitaciones y las grandes compras del convenio marco, en un solo lugar y no en tres.",
+          "Desde ahí, las Compras Ágiles que calzan contigo te llegan filtradas — junto con las licitaciones, en un solo aviso.",
           "Y llegan con contexto: a qué precio se adjudicó antes algo parecido, con su rango real. Cotizar sabiendo eso es distinto de cotizar adivinando.",
         ],
       },
